@@ -1,0 +1,8 @@
+{
+  "versionCode": 18,
+  "versionName": "1.17",
+  "url": "app.apk",
+  "sha256": "dc4a5f3e4b1bd7104073e6fa6fc8bc46ada8c00e3f8ebf883ed02013df54c64a",
+  "size": 1202448,
+  "notes": "v1.17: 方框比例修正 + 滑动延迟优化 + 远程更新"
+}
